@@ -3,7 +3,7 @@
 ## Revisions
 
 - **Before**: `5a1bfc4820` (main without the fix; the Control UI divider behavior matches v2026.12.15). Worktree `.worktrees/proof-227584-before`.
-- **After**: `2aec2fea0f488e7154db638650650b71a3783fdb` (PR #227584 head, includes the divider reasonLabel and channel-notice carry-through). Worktree `.worktrees/proof-227584`.
+- **After**: `70db4f798d7f941375fc8861720491d6abd9686d` (PR #227584 head, divider reasonLabel). Worktree `.worktrees/proof-227584`.
 
 ## Setup (both sides identical except the code revision)
 
@@ -27,7 +27,7 @@
 
 ## Observed results
 
-| | Before `5a1bfc4820` | After `2aec2fea0f` |
+| | Before `5a1bfc4820` | After `70db4f798d` |
 |---|---|---|
 | Backup answer visible | `Backup model answered this message.` | same |
 | Divider count | 1 | 1 |
